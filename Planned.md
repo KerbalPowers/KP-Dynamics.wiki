@@ -1,4 +1,10 @@
-:white_check_mark: Complete | :blue_square: In Progress[Other Maker] | :yellow_square: Texture in Progress | :orange_square: Mesh in Progress| :red_square: No Longer Planned | :black_large_square: Not Started
+✅ Complete | 🟦 In Progress[Other Maker] | 🟨 Texture in Progress | 🟧 Mesh in Progress
 
-* :blue_square: [MiffedStarfish] Turbine Generator
-* :blue_square: [MiffedStarfish] Nuclear Generator
+🟥 No Longer Planned | ⬜ Definite | ⬛  Maybe
+
+* 🟦 [MiffedStarfish] Turbine Generator
+* 🟦 [MiffedStarfish] Nuclear Generator
+* ⬜ Spherical Interstellar LF Tank
+* ⬜ Radial Spherical Interstellar LF Tank
+* ⬜ Spherical Interstellar Xenon Tank
+* ⬛ Deployable Solar Sail (Module Required)
